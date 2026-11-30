@@ -359,7 +359,9 @@ body {
         .project-card { position: relative; height: 240px; cursor: pointer; background-color: var(--border); background-size: cover; background-position: center; transition: 0.3s; border: 1px solid var(--border); overflow: hidden;}
         .project-card:hover { border-color: var(--primary); }
         .project-card img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(50%); transition: 0.4s; }
-        .project-card:hover img { filter: grayscale(0%); transform: scale(1.05); }
+        .paper-project img { object-fit: contain; background: #fff; filter: none; }
+        .project-figure { display: block; width: 100%; height: auto; margin: 0 0 16px; }
+        .project-card:not(.paper-project):hover img { filter: grayscale(0%); transform: scale(1.05); }
         
         .project-overlay { position: absolute; bottom: 0; left: 0; width: 100%; background: var(--bg); color: var(--primary); padding: 15px; box-sizing: border-box; font-size: 1.1em; font-weight: 600; border-top: 1px solid var(--border); transform: translateY(100%); transition: transform 0.3s ease;}
         .project-card { padding: 0; min-width: 0; text-align: left; }
@@ -650,8 +652,8 @@ body {
             <h2 class="lang-tc">我的專案</h2>
         </div>
         <div class="project-grid">
-            <button type="button" class="project-card" onclick="openModal('Spatiality Decoder', document.getElementById('spatiality-details').innerHTML)">
-                <img src="default.jpg" alt="">
+            <button type="button" class="project-card paper-project" onclick="openModal('Spatiality Decoder', document.getElementById('spatiality-details').innerHTML)">
+                <img src="assets/vrst-2026-spatiality-decoder.jpg" alt="" loading="lazy">
                 <span class="project-overlay">Spatiality Decoder</span>
             </button>
             
@@ -665,9 +667,9 @@ body {
                 <span class="project-overlay">CRAFT^2 Tangible Compass</span>
             </button>
             
-            <button type="button" class="project-card" onclick="openModal('Personal 3D Printing without Visual Dependency in the Generative AI Era: Opportunities and Challenges', document.getElementById('printing-details').innerHTML)">
-                <img src="default.jpg" alt="">
-                <span class="project-overlay">Personal 3D Printing without Visual Dependency</span>
+            <button type="button" class="project-card paper-project" onclick="openModal('3D Printing System', document.getElementById('printing-details').innerHTML)">
+                <img src="assets/dis-2026-personal-3d-printing.jpg" alt="" loading="lazy">
+                <span class="project-overlay">3D Printing System</span>
             </button>
             
             <button type="button" class="project-card" onclick="openModal('Line-Tracking Robot', 'Built an autonomous robot using Arduino Mega. Programmed custom PID-based control logic and 3D-modeled the chassis.', '')">
@@ -977,14 +979,19 @@ body {
 </footer>
 
 <template id="printing-details">
+    <img class="project-figure" src="assets/dis-2026-personal-3d-printing.jpg" alt="Generative AI aided 3D-printing workflow with examples of printed models and tactile patterns">
+    <strong>Personal 3D Printing without Visual Dependency in the Generative AI Era: Opportunities and Challenges</strong><br><br>
     <span class="lang-en">This ACM DIS 2026 Companion paper examines how generative AI could make personal 3D printing more accessible to blind and low-vision users, from finding or generating models to managing a print. Before co-first-authoring the paper, I built a Python backend using the OpenAI API for remote print management and prototyped ESP32-CAM monitoring with motor encoder feedback. The paper puts that engineering work in the context of the visual barriers that remain across the printing workflow.</span>
     <span class="lang-sc">这篇 ACM DIS 2026 Companion 论文探讨生成式 AI 如何帮助盲人和低视力用户使用个人 3D 打印，涵盖查找或生成模型到管理打印的过程。作为共同第一作者，我此前开发了集成 OpenAI API 的 Python 后端，用于远程管理打印，并制作了结合电机编码器反馈的 ESP32-CAM 监控原型。论文也讨论了打印流程中仍然存在的视觉依赖。</span>
     <span class="lang-tc">這篇 ACM DIS 2026 Companion 論文探討生成式 AI 如何協助盲人及低視力使用者使用個人 3D 列印，涵蓋尋找或生成模型到管理列印的過程。身為共同第一作者，我先前開發了整合 OpenAI API 的 Python 後端，用於遠端管理列印，並製作了結合馬達編碼器回饋的 ESP32-CAM 監控原型。論文也討論了列印流程中仍然存在的視覺依賴。</span>
     <br><br>
     <a class="text-link" href="https://doi.org/10.1145/3802974.3809447">ACM DIS 2026 Companion Paper</a>
+    <br>
+    <a class="text-link" href="assets/dis-2026-personal-3d-printing.pdf" target="_blank" rel="noopener">DIS 2026 poster (PDF)</a>
 </template>
 
 <template id="spatiality-details">
+    <img class="project-figure" src="assets/vrst-2026-spatiality-decoder.jpg" alt="Spatiality Decoder workflow from gesture-based capture to a Gaussian-splat scene">
     <span class="lang-en">Spatiality Decoder is a mixed-reality workflow that turns headset-captured footage into spatial scenes viewers can enter. It combines gesture-based capture, image rectification, spatial anchoring, and Gaussian splatting. I developed the Python computer vision pipeline that crops and corrects perspective in exhibit images captured by the headset.</span>
     <span class="lang-sc">Spatiality Decoder 是一套混合现实工作流程，可将头显拍摄的画面转换为可进入的空间场景。流程结合手势采集、图像校正、空间锚定和高斯泼溅。我负责开发 Python 计算机视觉流程，对头显拍摄的展品图像进行裁剪和透视校正。</span>
     <span class="lang-tc">Spatiality Decoder 是一套混合實境工作流程，可將頭顯拍攝的畫面轉換成可進入的空間場景。流程結合手勢擷取、影像校正、空間錨定與高斯潑濺。我負責開發 Python 電腦視覺流程，對頭顯拍攝的展品影像進行裁切與透視校正。</span>
@@ -992,6 +999,8 @@ body {
     <a class="text-link" href="https://doi.org/10.1145/3822517.3849951">ACM VRST 2026 Poster</a>
     &nbsp;·&nbsp;
     <a class="text-link" href="https://github.com/dangqingliu/3dgs-autowarp">Code</a>
+    <br>
+    <a class="text-link" href="assets/vrst-2026-spatiality-decoder.pdf" target="_blank" rel="noopener">VRST 2026 manuscript (PDF)</a>
 </template>
 
 <div id="projectModal" class="modal">
