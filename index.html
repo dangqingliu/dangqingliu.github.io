@@ -363,6 +363,8 @@ body {
         
         .project-overlay { position: absolute; bottom: 0; left: 0; width: 100%; background: var(--bg); color: var(--primary); padding: 15px; box-sizing: border-box; font-size: 1.1em; font-weight: 600; border-top: 1px solid var(--border); transform: translateY(100%); transition: transform 0.3s ease;}
         .project-card:hover .project-overlay { transform: translateY(0); }
+        .spatiality-card { padding: 0; min-width: 0; text-align: left; }
+        .spatiality-card .project-overlay { transform: none; }
 
         .cv-header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--primary); padding-bottom: 10px; margin-bottom: 50px; }
         .cv-header h2 { font-size: 2.5em; margin: 0; text-transform: uppercase; letter-spacing: -1px;}
@@ -642,10 +644,10 @@ body {
             <h2 class="lang-tc">我的專案</h2>
         </div>
         <div class="project-grid">
-            <div class="project-card" onclick="openModal('HMD Interactive Museum Experience', 'Developed computer vision algorithms in Python to enable clickable, interactive paintings for Head-Mounted Display (HMD) users in museum settings.', 'https://github.com/dangqingliu/3dgs-autowarp')">
-                <img src="default.jpg" alt="HMD">
-                <div class="project-overlay">HMD Interactive Museum</div>
-            </div>
+            <button type="button" class="project-card spatiality-card" onclick="openModal('Spatiality Decoder', document.getElementById('spatiality-details').innerHTML)">
+                <img src="default.jpg" alt="">
+                <span class="project-overlay">Spatiality Decoder</span>
+            </button>
             
             <div class="project-card" onclick="openModal('Arcade 3-Lane Dodger', 'Designed and implemented a retro arcade game on a DE1-SoC FPGA board using SystemVerilog. Programmed custom digital logic for real-time collision detection.', 'https://github.com/dangqingliu/Arcade-3-Lane-Dodger-on-DE1-SoC')">
                 <img src="dodge.jpg" alt="Dodge">
@@ -868,7 +870,7 @@ body {
 
         <div class="cv-item">
             <div class="cv-item-header">
-                <span>HMD Interactive Museum Experience</span>
+                <span>Spatiality Decoder</span>
                 <span>Seattle, WA</span>
             </div>
             <div class="cv-item-subheader">
@@ -878,16 +880,13 @@ body {
                 <span class="date-text">Mar. 2026 - Jun. 2026</span>
             </div>
             <ul class="lang-en">
-                <li>Developing Python-based computer vision (CV) algorithms to render museum paintings interactive and clickable for Head-Mounted Display (HMD) users.</li>
-                <li>Processing dynamic visual inputs to precisely align virtual interactions with physical environments.</li>
+                <li>Developed a Python computer vision pipeline that crops and corrects perspective in exhibit images captured by a headset.</li>
             </ul>
             <ul class="lang-sc">
-                <li>开发基于 Python 的计算机视觉 (CV) 算法，使博物馆画作在头显 (HMD) 中呈现可点击的交互效果。</li>
-                <li>处理动态视觉输入，将虚拟交互与物理环境精准对齐。</li>
+                <li>开发 Python 计算机视觉流程，对头显拍摄的展品图像进行裁剪和透视校正。</li>
             </ul>
             <ul class="lang-tc">
-                <li>開發基於 Python 的電腦視覺 (CV) 演算法，使博物館畫作在頭顯 (HMD) 中呈現可點擊的互動效果。</li>
-                <li>處理動態視覺輸入，將虛擬互動與物理環境精準對齊。</li>
+                <li>開發 Python 電腦視覺流程，對頭顯拍攝的展品影像進行裁切與透視校正。</li>
             </ul>
         </div>
 
@@ -968,6 +967,16 @@ body {
         &copy; Copyright 2026 Dangqing Liu
     </div>
 </footer>
+
+<template id="spatiality-details">
+    <span class="lang-en">Spatiality Decoder is a mixed-reality workflow that turns headset-captured footage into spatial scenes viewers can enter. It combines gesture-based capture, image rectification, spatial anchoring, and Gaussian splatting. I developed the Python computer vision pipeline that crops and corrects perspective in exhibit images captured by the headset.</span>
+    <span class="lang-sc">Spatiality Decoder 是一套混合现实工作流程，可将头显拍摄的画面转换为可进入的空间场景。流程结合手势采集、图像校正、空间锚定和高斯泼溅。我负责开发 Python 计算机视觉流程，对头显拍摄的展品图像进行裁剪和透视校正。</span>
+    <span class="lang-tc">Spatiality Decoder 是一套混合實境工作流程，可將頭顯拍攝的畫面轉換成可進入的空間場景。流程結合手勢擷取、影像校正、空間錨定與高斯潑濺。我負責開發 Python 電腦視覺流程，對頭顯拍攝的展品影像進行裁切與透視校正。</span>
+    <br><br>
+    <a class="text-link" href="https://doi.org/10.1145/3822517.3849951">ACM VRST 2026 Poster</a>
+    &nbsp;·&nbsp;
+    <a class="text-link" href="https://github.com/dangqingliu/3dgs-autowarp">Code</a>
+</template>
 
 <div id="projectModal" class="modal">
     <div class="modal-content">
