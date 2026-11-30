@@ -764,6 +764,18 @@ body {
                 <span class="lang-tc degree-text">暑期實習生</span>
                 <span class="date-text">Jul. 2026 - Sep. 2026</span>
             </div>
+            <ul class="lang-en">
+                <li>Supported data and report preparation and helped automate recurring Excel spreadsheet tasks.</li>
+                <li>Observed automotive production lines firsthand to understand manufacturing workflows and operating conditions.</li>
+            </ul>
+            <ul class="lang-sc">
+                <li>协助整理数据、处理报表文件，并帮助将重复性的 Excel 表格操作自动化。</li>
+                <li>实地了解汽车生产线的运行情况、制造流程和现场作业。</li>
+            </ul>
+            <ul class="lang-tc">
+                <li>協助整理資料、處理報表檔案，並協助將重複性的 Excel 試算表作業自動化。</li>
+                <li>實地了解汽車生產線的運作狀況、製造流程與現場作業。</li>
+            </ul>
         </div>
 
         <div class="cv-item">
@@ -886,19 +898,25 @@ body {
                 <span>Seattle, WA</span>
             </div>
             <div class="cv-item-subheader">
-                <span class="lang-en degree-text">Algorithm Developer</span>
-                <span class="lang-sc degree-text">算法开发者</span>
-                <span class="lang-tc degree-text">演算法開發者</span>
+                <span class="lang-en degree-text">Computer Vision Developer</span>
+                <span class="lang-sc degree-text">计算机视觉开发者</span>
+                <span class="lang-tc degree-text">電腦視覺開發者</span>
                 <span class="date-text">Mar. 2026 - Jun. 2026</span>
             </div>
             <ul class="lang-en">
-                <li>Developed a Python computer vision pipeline that crops and corrects perspective in exhibit images captured by a headset.</li>
+                <li>Built a Python and OpenCV pipeline that detects exhibit boundaries in headset footage and rectifies oblique views for mixed-reality interaction.</li>
+                <li>Implemented Canny edge detection and contour mapping to isolate target corners, then applied a homography to flatten, deskew, and crop each image.</li>
+                <li>Corrected perspective distortion in real time so rectified exhibit images could serve as clickable 2D interfaces.</li>
             </ul>
             <ul class="lang-sc">
-                <li>开发 Python 计算机视觉流程，对头显拍摄的展品图像进行裁剪和透视校正。</li>
+                <li>使用 Python 和 OpenCV 开发计算机视觉流程，从头显拍摄的视频中检测展品边界并校正斜视画面，以支持混合现实交互。</li>
+                <li>利用 Canny 边缘检测和轮廓分析定位目标角点，再通过单应性变换校正透视、纠正倾斜并裁剪图像。</li>
+                <li>实时校正透视畸变，使校正后的展品图像可用作可点击的二维界面。</li>
             </ul>
             <ul class="lang-tc">
-                <li>開發 Python 電腦視覺流程，對頭顯拍攝的展品影像進行裁切與透視校正。</li>
+                <li>使用 Python 和 OpenCV 開發電腦視覺流程，從頭戴式裝置拍攝的影片中偵測展品邊界並校正斜視畫面，以支援混合實境互動。</li>
+                <li>利用 Canny 邊緣偵測和輪廓分析定位目標角點，再透過單應性轉換校正透視、修正傾斜並裁切影像。</li>
+                <li>即時校正透視失真，使校正後的展品影像可用作可點選的二維介面。</li>
             </ul>
         </div>
 
@@ -914,19 +932,22 @@ body {
                 <span class="date-text">Mar. 2026</span>
             </div>
             <ul class="lang-en">
-                <li>Designed and implemented a retro arcade game on a DE1-SoC FPGA board using SystemVerilog.</li>
-                <li>Programmed custom digital logic for real-time collision detection, user input processing, and LED display rendering.</li>
-                <li>The synthesized design used 422 ALUTs and 212 registers.</li>
+                <li>Architected a SystemVerilog game controller on the DE1-SoC (Cyclone V) with separate datapath, collision detection, and finite-state machine modules.</li>
+                <li>Used two-flop synchronizers and edge detectors to reduce metastability risk from button inputs. The synthesized design used 422 ALUTs and 212 registers.</li>
+                <li>Implemented a 10-bit LFSR for pseudorandom enemy generation and adjusted the game tick rate based on score.</li>
+                <li>Wrote custom GPIO drivers for seven-segment displays and an external LED matrix.</li>
             </ul>
             <ul class="lang-sc">
-                <li>使用 SystemVerilog 在 DE1-SoC FPGA 开发板上设计并实现了一款复古街机游戏。</li>
-                <li>为实时碰撞检测、用户输入处理及 LED 显示渲染编写了定制的数字逻辑。</li>
-                <li>设计综合后使用 422 个 ALUT 和 212 个寄存器。</li>
+                <li>在 DE1-SoC（Cyclone V）上用 SystemVerilog 设计游戏控制器，将数据通路、碰撞检测和有限状态机划分为独立模块。</li>
+                <li>使用双触发器同步器和边沿检测降低按键输入的亚稳态风险。综合结果为 422 个 ALUT 和 212 个寄存器。</li>
+                <li>使用 10 位线性反馈移位寄存器生成伪随机敌人，并根据得分动态调整游戏节拍。</li>
+                <li>编写 GPIO 驱动，控制七段数码管和外接 LED 矩阵。</li>
             </ul>
             <ul class="lang-tc">
-                <li>使用 SystemVerilog 在 DE1-SoC FPGA 開發板上設計並實現了一款復古街機遊戲。</li>
-                <li>為即時碰撞檢測、使用者輸入處理及 LED 顯示渲染編寫了客製化的數位邏輯。</li>
-                <li>設計綜合後使用 422 個 ALUT 和 212 個暫存器。</li>
+                <li>在 DE1-SoC（Cyclone V）上用 SystemVerilog 設計遊戲控制器，將資料路徑、碰撞偵測與有限狀態機劃分為獨立模組。</li>
+                <li>使用雙正反器同步器和邊緣偵測降低按鍵輸入的亞穩態風險。合成結果為 422 個 ALUT 和 212 個暫存器。</li>
+                <li>使用 10 位元線性回授移位暫存器產生虛擬隨機敵人，並依分數動態調整遊戲節拍。</li>
+                <li>撰寫 GPIO 驅動程式，控制七段顯示器和外接 LED 矩陣。</li>
             </ul>
         </div>
 
@@ -942,18 +963,22 @@ body {
                 <span class="date-text">Nov. 2025 - Apr. 2026</span>
             </div>
             <ul class="lang-en">
-                <li>Developed a Python backend using the OpenAI API for remote print management and prototyped ESP32-CAM monitoring with motor encoder feedback.</li>
-                <li>Co-first-authored an <a class="text-link" href="https://doi.org/10.1145/3802974.3809447">ACM DIS 2026 Companion paper</a> on personal 3D printing without visual dependency.</li>
+                <li>Prototyped a workflow combining automated multi-view image capture with multimodal AI to reduce visual dependence for blind and low-vision makers.</li>
+                <li>Built a scanning turntable using an ESP8266 and an ESP32-CAM linked by serial communication. A 28BYJ-48 stepper motor and ULN2003 driver enabled four synchronized captures per revolution.</li>
+                <li>Built a Python FastAPI layer with async task handling to keep the interface responsive during microcontroller file transfers and OpenAI API requests.</li>
+                <li>Co-first-authored the ACM DIS 2026 Companion paper on the system.</li>
             </ul>
             <ul class="lang-sc">
-                <li>开发集成 OpenAI API 的 Python 后端，用于远程 3D 打印管理。</li>
-                <li>实现 ESP32-CAM 监控与电机编码器反馈，以优化自动化工作流。</li>
-                <li>作为共同第一作者发表了关于降低个人 3D 打印视觉依赖的 <a class="text-link" href="https://doi.org/10.1145/3802974.3809447">ACM DIS 2026 Companion 论文</a>。</li>
+                <li>构建结合自动多视角拍摄和多模态 AI 的原型流程，探索如何降低盲人和低视力创客在个人 3D 打印中的视觉依赖。</li>
+                <li>通过串口同步 ESP8266 和 ESP32-CAM，搭建扫描转台。使用 28BYJ-48 步进电机和 ULN2003 驱动器，每转一圈同步拍摄四张图像。</li>
+                <li>使用 Python FastAPI 构建异步接口，在微控制器传输文件和请求 OpenAI API 时保持界面响应。</li>
+                <li>以共同第一作者身份在 ACM DIS 2026 Companion 发表系统相关论文。</li>
             </ul>
             <ul class="lang-tc">
-                <li>開發整合 OpenAI API 的 Python 後端，用於遠端 3D 列印管理。</li>
-                <li>實現 ESP32-CAM 監控與馬達編碼器回饋，以優化自動化工作流。</li>
-                <li>身為共同第一作者發表了關於降低個人 3D 列印視覺依賴的 <a class="text-link" href="https://doi.org/10.1145/3802974.3809447">ACM DIS 2026 Companion 論文</a>。</li>
+                <li>建構結合自動多視角拍攝與多模態 AI 的原型流程，探索如何降低盲人及低視力創客在個人 3D 列印中的視覺依賴。</li>
+                <li>透過序列通訊同步 ESP8266 和 ESP32-CAM，搭建掃描轉台。使用 28BYJ-48 步進馬達與 ULN2003 驅動器，每轉一圈同步拍攝四張影像。</li>
+                <li>使用 Python FastAPI 建構非同步介面，在微控制器傳輸檔案及呼叫 OpenAI API 時維持介面反應。</li>
+                <li>以共同第一作者身分在 ACM DIS 2026 Companion 發表系統相關論文。</li>
             </ul>
         </div>
 
