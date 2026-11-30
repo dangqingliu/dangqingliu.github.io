@@ -662,9 +662,9 @@ body {
                 <span class="project-overlay">Arcade 3-Lane Dodger</span>
             </button>
             
-            <button type="button" class="project-card" onclick="openModal('CRAFT2 Wearable Aid', 'Developed a wearable navigation aid for visually impaired users. Designed the motor actuation subsystem using Arduino Nano.', '')">
+            <button type="button" class="project-card" onclick="openModal('HaptiNav', document.getElementById('haptinav-details').innerHTML)">
                 <img src="craft2.jpg" alt="">
-                <span class="project-overlay">CRAFT^2 Tangible Compass</span>
+                <span class="project-overlay">HaptiNav</span>
             </button>
             
             <button type="button" class="project-card paper-project" onclick="openModal('3D Printing System', document.getElementById('printing-details').innerHTML)">
@@ -792,14 +792,20 @@ body {
             <ul class="lang-en">
                 <li>Addressing UI/UX design challenges and developing frontend features using JavaScript to improve user interaction flow and frontend performance.</li>
                 <li>Optimizing backend database structures and integrating Supabase to ensure efficient data retrieval and system scalability.</li>
+                <li>Implemented a Gmail feature that helps users unsubscribe from promotional emails.</li>
+                <li>Gained hands-on experience with the full-stack development workflow, from frontend changes to backend integration and debugging.</li>
             </ul>
             <ul class="lang-sc">
                 <li>负责处理平台 UI/UX 设计挑战，并使用 JavaScript 开发前端功能以提升用户交互流程与前端性能。</li>
                 <li>优化后端数据库结构并整合 Supabase，确保高效的数据检索与系统的可扩展性。</li>
+                <li>开发 Gmail 推销邮件退订功能，帮助用户取消订阅。</li>
+                <li>参与从前端改动到后端集成与调试的完整开发流程，积累了全栈开发经验。</li>
             </ul>
             <ul class="lang-tc">
                 <li>負責處理平台 UI/UX 設計挑戰，並使用 JavaScript 開發前端功能以提升用戶互動流程與前端性能。</li>
                 <li>優化後端資料庫結構並整合 Supabase，確保高效的資料檢索與系統的可擴展性。</li>
+                <li>開發 Gmail 促銷郵件退訂功能，協助使用者取消訂閱。</li>
+                <li>參與從前端修改到後端整合與除錯的完整開發流程，累積了全端開發經驗。</li>
             </ul>
         </div>
 
@@ -817,14 +823,17 @@ body {
             <ul class="lang-en">
                 <li>Assisting Prof. Alex Mamishev in EE 393 course operations, grading students' assignments, and guiding students through technical writing and communication concepts.</li>
                 <li>Supported approximately 100 students.</li>
+                <li>Revised course materials based on student feedback and guided students in using EndNote to manage references.</li>
             </ul>
             <ul class="lang-sc">
                 <li>协助 Alex Mamishev 教授进行 EE 393 课程的教学工作，批改学生作业，辅导学生掌握技术写作与专业沟通技巧。</li>
                 <li>为约 100 名学生提供指导。</li>
+                <li>根据学生反馈协助修改课件，并指导学生使用 EndNote 管理参考文献。</li>
             </ul>
             <ul class="lang-tc">
                 <li>協助 Alex Mamishev 教授進行 EE 393 課程的教學工作，批改學生作业，輔導學生掌握技術寫作與專業溝通技巧。</li>
                 <li>為約 100 名學生提供指導。</li>
+                <li>根據學生回饋協助修改教材，並指導學生使用 EndNote 管理參考文獻。</li>
             </ul>
         </div>
 
@@ -1007,6 +1016,12 @@ body {
     </div>
 </footer>
 
+<template id="haptinav-details">
+    <span class="lang-en">HaptiNav is a CRAFT² wearable navigation prototype for blind and low-vision users. I wrote Arduino C/C++ firmware for the Arduino Nano to convey directions through vibration motors. I soldered and assembled circuits across prototype iterations, fabricated 3D-printed components, and debugged motor operation and electrical connections during integration and testing. I prepared the project poster and presented HaptiNav at the UW Undergraduate Research Symposium in May 2026.</span>
+    <span class="lang-sc">HaptiNav 是 CRAFT² 为盲人和低视力用户开发的可穿戴导航原型。我为 Arduino Nano 编写 C/C++ 固件，通过振动马达提供方向提示。在多轮原型迭代中，我焊接并组装电路、制作 3D 打印零件，并在系统集成和测试时排查电机运行及电气连接问题。我还制作了项目海报，并于 2026 年 5 月在华盛顿大学本科生研究研讨会上展示 HaptiNav。</span>
+    <span class="lang-tc">HaptiNav 是 CRAFT² 為盲人及低視力使用者開發的穿戴式導航原型。我為 Arduino Nano 撰寫 C/C++ 韌體，透過振動馬達提供方向提示。在多輪原型迭代中，我焊接並組裝電路、製作 3D 列印零件，並在系統整合與測試時排查馬達運作及電氣連接問題。我也製作了專案海報，並於 2026 年 5 月在華盛頓大學大學部研究研討會發表 HaptiNav。</span>
+</template>
+
 <template id="printing-details">
     <img class="project-figure" src="assets/dis-2026-personal-3d-printing.jpg" alt="Generative AI aided 3D-printing workflow with examples of printed models and tactile patterns">
     <strong>Personal 3D Printing without Visual Dependency in the Generative AI Era: Opportunities and Challenges</strong><br><br>
@@ -1029,7 +1044,7 @@ body {
     &nbsp;·&nbsp;
     <a class="text-link" href="https://github.com/dangqingliu/3dgs-autowarp">Code</a>
     <br>
-    <a class="text-link" href="assets/vrst-2026-spatiality-decoder.pdf" target="_blank" rel="noopener">VRST 2026 manuscript (PDF)</a>
+    <a class="text-link" href="assets/vrst-2026-spatiality-decoder-poster.pdf" target="_blank" rel="noopener">VRST 2026 poster (PDF)</a>
 </template>
 
 <div id="projectModal" class="modal">
